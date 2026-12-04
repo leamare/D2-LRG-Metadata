@@ -411,7 +411,7 @@
       "egg":"thd,тхд",
       "en_ru_scr":"ешвургтеук"
     },
-    "alticons":["carnival"],
+    "alticons":["carnival", "alt1", "alt2", "alt3"],
     "released": [
       [ 1288558800, 0, 1 ]
     ]
